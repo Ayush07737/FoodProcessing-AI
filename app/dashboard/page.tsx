@@ -146,14 +146,14 @@ export default function Dashboard() {
                                 b.status === "Listed"
                                   ? "rgba(5,150,105,0.12)"
                                   : b.status === "Draft"
-                                  ? "rgba(234,179,8,0.12)"
-                                  : "rgba(14,165,233,0.12)",
+                                    ? "rgba(234,179,8,0.12)"
+                                    : "rgba(14,165,233,0.12)",
                               color:
                                 b.status === "Listed"
                                   ? "var(--accent)"
                                   : b.status === "Draft"
-                                  ? "var(--warning)"
-                                  : "var(--info)",
+                                    ? "var(--warning)"
+                                    : "var(--info)",
                             }}
                           >
                             {b.status}
